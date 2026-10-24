@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Obi Uchenna David — AVP Engineering at Cowrywise | Software Engineer, Lagos Nigeria</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Obi Uchenna David, AVP Engineering at Cowrywise | Software Engineer, Lagos Nigeria</title>
 <meta name="description" content="Obi Uchenna David is the Associate Vice President of Engineering at Cowrywise, building Nigeria's financial infrastructure. A decade of shipping fintech, open-source tools, and teaching code to kids.">
 <meta name="author" content="Obi Uchenna David">
 <meta name="keywords" content="Obi Uchenna David, othreecodes, Cowrywise, AVP Engineering, software engineer Nigeria, fintech Lagos, Android developer, Python developer, Kotlin, infrastructure engineering, Cowrywise Roundup, knowIT NGO, NatGrid Monitor">
@@ -11,23 +11,23 @@
 <link rel="canonical" href="https://davidmadethis.com">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Obi Uchenna David — Engineering Leader">
+<meta property="og:title" content="Obi Uchenna David, Engineering Leader">
 <meta property="og:description" content="AVP Engineering at Cowrywise. A decade of building fintech, open-source tools, and teaching kids to code in Lagos.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://davidmadethis.com">
 <meta property="og:image" content="https://davidmadethis.com/og-image.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="1024">
-<meta property="og:image:alt" content="Obi Uchenna David — AVP Engineering at Cowrywise">
+<meta property="og:image:alt" content="Obi Uchenna David, AVP Engineering at Cowrywise">
 <meta property="og:locale" content="en_NG">
 <meta property="og:site_name" content="Obi Uchenna David">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Obi Uchenna David — Engineering Leader">
+<meta name="twitter:title" content="Obi Uchenna David, Engineering Leader">
 <meta name="twitter:description" content="AVP Engineering at Cowrywise. Building Nigeria's financial infrastructure.">
 <meta name="twitter:image" content="https://davidmadethis.com/og-image.png">
-<meta name="twitter:image:alt" content="Obi Uchenna David — AVP Engineering at Cowrywise">
+<meta name="twitter:image:alt" content="Obi Uchenna David, AVP Engineering at Cowrywise">
 
 <!-- Structured Data (JSON-LD) -->
 <script type="application/ld+json">
@@ -62,466 +62,192 @@
   }
 }
 </script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --bg:#0f0f0f;
-  --bg-elevated:#161616;
-  --bg-card:#1a1a1a;
-  --amber:#c8923c;
-  --amber-light:#e0a94f;
-  --amber-dim:rgba(200,146,60,.12);
-  --text:#e8e4de;
-  --text-muted:#8a857d;
-  --text-dim:#5a5650;
-  --serif:'Playfair Display',Georgia,serif;
-  --body:'Source Serif 4',Georgia,serif;
-  --mono:'JetBrains Mono',monospace;
-}
-html{scroll-behavior:smooth;font-size:16px;background:var(--bg);color:var(--text)}
-body{font-family:var(--body);line-height:1.7;overflow-x:hidden;position:relative}
-
-/* Grain overlay */
-body::before{
-  content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;
-  opacity:.035;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size:128px 128px;
-}
-
-::selection{background:var(--amber);color:var(--bg)}
-
-a{color:var(--amber);text-decoration:none;transition:color .2s}
-a:hover{color:var(--amber-light)}
-
-/* ─── NAV ─── */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  padding:1.5rem 3rem;
-  display:flex;justify-content:space-between;align-items:center;
-  background:rgba(15,15,15,.85);backdrop-filter:blur(12px);
-  border-bottom:1px solid rgba(200,146,60,.08);
-  transition:transform .3s;
-}
-nav.hide{transform:translateY(-100%)}
-.nav-logo{font-family:var(--mono);font-size:.85rem;letter-spacing:.15em;color:var(--text-muted);text-transform:uppercase}
-.nav-logo span{color:var(--amber)}
-.nav-links{display:flex;gap:2.5rem;list-style:none}
-.nav-links a{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);position:relative}
-.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--amber);transition:width .3s}
-.nav-links a:hover{color:var(--text)}.nav-links a:hover::after{width:100%}
-
-.mobile-toggle{display:none;background:none;border:none;color:var(--text);font-size:1.5rem;cursor:pointer}
-
-/* ─── HERO ─── */
-.hero{
-  min-height:100vh;display:flex;flex-direction:column;justify-content:center;
-  padding:8rem 3rem 4rem;
-  position:relative;
-}
-.hero-eyebrow{
-  font-family:var(--mono);font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;
-  color:var(--amber);margin-bottom:2rem;
-  opacity:0;animation:fadeUp .8s .3s forwards;
-}
-.hero h1{
-  font-family:var(--serif);font-weight:900;
-  font-size:clamp(3rem,8vw,7rem);line-height:1;
-  margin-bottom:1.5rem;
-  opacity:0;animation:fadeUp .8s .5s forwards;
-}
-.hero h1 em{font-style:italic;color:var(--amber);font-weight:700}
-.hero-sub{
-  font-size:clamp(1.1rem,2vw,1.35rem);color:var(--text-muted);
-  max-width:38ch;line-height:1.6;
-  opacity:0;animation:fadeUp .8s .7s forwards;
-}
-.hero-line{
-  position:absolute;left:3rem;bottom:4rem;
-  width:1px;height:80px;background:linear-gradient(to bottom,var(--amber),transparent);
-  opacity:0;animation:fadeIn 1s 1.2s forwards;
-}
-.hero-scroll{
-  position:absolute;left:2.2rem;bottom:2rem;
-  font-family:var(--mono);font-size:.65rem;letter-spacing:.15em;
-  color:var(--text-dim);writing-mode:vertical-rl;
-  opacity:0;animation:fadeIn 1s 1.4s forwards;
-}
-
-/* ─── SECTIONS ─── */
-section{padding:7rem 3rem}
-.section-label{
-  font-family:var(--mono);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;
-  color:var(--amber);margin-bottom:3rem;display:flex;align-items:center;gap:1.5rem;
-}
-.section-label::after{content:'';flex:1;height:1px;background:var(--amber-dim);max-width:200px}
-.section-title{
-  font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);font-weight:700;
-  margin-bottom:1.5rem;line-height:1.15;
-}
-
-/* ─── ABOUT ─── */
-.about{max-width:900px}
-.about p{color:var(--text-muted);font-size:1.1rem;margin-bottom:1.5rem;max-width:60ch}
-.about p strong{color:var(--text);font-weight:600}
-.about-highlight{
-  margin-top:3rem;padding:2rem 2.5rem;
-  border-left:2px solid var(--amber);
-  background:var(--amber-dim);
-  font-family:var(--serif);font-style:italic;font-size:1.15rem;
-  color:var(--text);line-height:1.7;max-width:55ch;
-}
-
-/* ─── EXPERIENCE ─── */
-.timeline{max-width:800px;position:relative;padding-left:3rem}
-.timeline::before{
-  content:'';position:absolute;left:0;top:0;bottom:0;width:1px;
-  background:linear-gradient(to bottom,var(--amber),var(--text-dim),transparent);
-}
-.timeline-item{
-  position:relative;margin-bottom:3.5rem;
-  opacity:0;transform:translateY(20px);transition:all .6s cubic-bezier(.22,1,.36,1);
-}
-.timeline-item.visible{opacity:1;transform:none}
-.timeline-item::before{
-  content:'';position:absolute;left:-3rem;top:.6rem;
-  width:9px;height:9px;border-radius:50%;
-  background:var(--bg);border:2px solid var(--amber);
-  transition:background .3s;
-}
-.timeline-item:first-child::before{background:var(--amber);box-shadow:0 0 12px rgba(200,146,60,.4)}
-.timeline-role{font-family:var(--serif);font-size:1.4rem;font-weight:700;margin-bottom:.3rem}
-.timeline-company{color:var(--amber);font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
-.timeline-desc{color:var(--text-muted);margin-top:.6rem;font-size:.95rem;max-width:50ch}
-.timeline-current{
-  display:inline-block;font-family:var(--mono);font-size:.65rem;
-  padding:.25rem .7rem;background:var(--amber-dim);color:var(--amber);
-  border-radius:2px;margin-left:.8rem;letter-spacing:.05em;vertical-align:middle;
-}
-
-/* ─── EXPERTISE ─── */
-.expertise-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;
-  max-width:1100px;
-}
-.expertise-card{
-  padding:2rem;background:var(--bg-card);border:1px solid rgba(255,255,255,.04);
-  position:relative;overflow:hidden;
-  transition:border-color .3s,transform .3s;
-}
-.expertise-card:hover{border-color:rgba(200,146,60,.2);transform:translateY(-2px)}
-.expertise-card::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:2px;
-  background:linear-gradient(90deg,var(--amber),transparent);
-  transform:scaleX(0);transform-origin:left;transition:transform .4s;
-}
-.expertise-card:hover::before{transform:scaleX(1)}
-.expertise-card h3{
-  font-family:var(--serif);font-size:1.15rem;margin-bottom:1rem;color:var(--text);
-}
-.expertise-tags{display:flex;flex-wrap:wrap;gap:.5rem}
-.expertise-tags span{
-  font-family:var(--mono);font-size:.72rem;
-  padding:.3rem .7rem;background:rgba(255,255,255,.04);color:var(--text-muted);
-  border-radius:2px;letter-spacing:.02em;
-}
-
-/* ─── PROJECTS ─── */
-.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem;max-width:1100px}
-.project-card{
-  padding:2.5rem;background:var(--bg-card);border:1px solid rgba(255,255,255,.04);
-  position:relative;overflow:hidden;
-  transition:border-color .4s;
-}
-.project-card:hover{border-color:rgba(200,146,60,.15)}
-.project-num{
-  font-family:var(--mono);font-size:.7rem;color:var(--text-dim);
-  margin-bottom:1rem;letter-spacing:.1em;
-}
-.project-card h3{font-family:var(--serif);font-size:1.3rem;margin-bottom:.8rem}
-.project-card p{color:var(--text-muted);font-size:.92rem;line-height:1.7}
-.project-link{
-  display:inline-block;margin-top:1.2rem;font-family:var(--mono);font-size:.75rem;
-  letter-spacing:.08em;color:var(--amber);
-  position:relative;padding-bottom:2px;
-}
-.project-link::after{
-  content:'';position:absolute;bottom:0;left:0;width:100%;height:1px;
-  background:var(--amber);transform:scaleX(0);transform-origin:right;transition:transform .3s;
-}
-.project-link:hover::after{transform:scaleX(1);transform-origin:left}
-
-/* ─── CONTACT ─── */
-.contact{text-align:center;padding:8rem 3rem}
-.contact .section-label{justify-content:center}
-.contact .section-label::after{display:none}
-.contact .section-title{max-width:14ch;margin:0 auto 1.5rem}
-.contact p{color:var(--text-muted);font-size:1.05rem;margin-bottom:3rem;max-width:40ch;margin-left:auto;margin-right:auto}
-.contact-email{
-  font-family:var(--serif);font-size:clamp(1.2rem,3vw,1.8rem);
-  color:var(--text);position:relative;display:inline-block;
-  padding-bottom:4px;
-}
-.contact-email::after{
-  content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;
-  background:var(--amber);transition:transform .3s;transform-origin:left;
-}
-.contact-email:hover{color:var(--amber)}
-.contact-email:hover::after{animation:pulse-line 1s infinite}
-.socials{
-  display:flex;justify-content:center;gap:2.5rem;margin-top:3rem;flex-wrap:wrap;
-}
-.socials a{
-  font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--text-dim);transition:color .3s;
-}
-.socials a:hover{color:var(--amber)}
-
-/* ─── FOOTER ─── */
-footer{
-  padding:3rem;text-align:center;
-  border-top:1px solid rgba(255,255,255,.04);
-}
-footer p{font-family:var(--mono);font-size:.7rem;color:var(--text-dim);letter-spacing:.1em}
-footer span{color:var(--amber)}
-
-/* ─── ANIMATIONS ─── */
-@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes pulse-line{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.6)}}
-
-.reveal{opacity:0;transform:translateY(30px);transition:all .7s cubic-bezier(.22,1,.36,1)}
-.reveal.visible{opacity:1;transform:none}
-
-/* ─── RESPONSIVE ─── */
-@media(max-width:768px){
-  nav{padding:1rem 1.5rem}
-  .nav-links{
-    position:fixed;top:0;right:-100%;width:70vw;height:100vh;
-    background:var(--bg-elevated);flex-direction:column;
-    padding:5rem 2rem;gap:2rem;
-    transition:right .4s cubic-bezier(.22,1,.36,1);
-    border-left:1px solid rgba(200,146,60,.1);
-  }
-  .nav-links.open{right:0}
-  .mobile-toggle{display:block;z-index:101}
-  section,.hero{padding:5rem 1.5rem}
-  .hero{padding-top:6rem}
-  .hero-line,.hero-scroll{display:none}
-  .timeline{padding-left:2rem}
-  .timeline-item::before{left:-2rem}
-  .expertise-grid,.projects-grid{grid-template-columns:1fr}
-}
-@media(max-width:480px){
-  .hero h1{font-size:2.5rem}
-  .socials{flex-direction:column;align-items:center;gap:1.5rem}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/cathedral.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="module" src="js/cathedral.js"></script>
 </head>
 <body>
+<div class="site">
 
-<nav id="nav">
-  <div class="nav-logo"><span>@</span>othreecodes</div>
-  <button class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle menu">☰</button>
-  <ul class="nav-links">
-    <li><a href="#about" onclick="this.closest('.nav-links').classList.remove('open')">About</a></li>
-    <li><a href="#experience" onclick="this.closest('.nav-links').classList.remove('open')">Experience</a></li>
-    <li><a href="#expertise" onclick="this.closest('.nav-links').classList.remove('open')">Expertise</a></li>
-    <li><a href="#projects" onclick="this.closest('.nav-links').classList.remove('open')">Projects</a></li>
-    <li><a href="#contact" onclick="this.closest('.nav-links').classList.remove('open')">Contact</a></li>
-  </ul>
-</nav>
+  <nav class="elevator" aria-label="Floors">
+    <div class="elevator__cap" aria-hidden="true">Floor</div>
+    <div class="elevator__floor" data-floor-label aria-live="polite">G</div>
+    <div class="elevator__name" data-floor-name>Lobby</div>
+    <button class="elevator__btn" type="button" data-go="bell" aria-label="Floor 6, bell tower: contact">6</button>
+    <button class="elevator__btn" type="button" data-go="choir" aria-label="Floor 5, choir: talks and teaching">5</button>
+    <button class="elevator__btn" type="button" data-go="chapels" aria-label="Floor 4, chapels: projects">4</button>
+    <button class="elevator__btn" type="button" data-go="workshop" aria-label="Floor 3, workshop: stack">3</button>
+    <button class="elevator__btn" type="button" data-go="nave" aria-label="Floor 2, nave: career">2</button>
+    <button class="elevator__btn" type="button" data-go="foundation" aria-label="Floor 1, foundation: origins">1</button>
+    <button class="elevator__btn is-active" type="button" data-go="ground" aria-label="Ground floor" aria-current="true">G</button>
+  </nav>
 
-<section class="hero">
-  <p class="hero-eyebrow">Lagos, Nigeria — @othreecodes</p>
-  <h1>Obi Uchenna<br><em>David</em></h1>
-  <p class="hero-sub">I build things because I can't not build things.</p>
-  <div class="hero-line"></div>
-  <span class="hero-scroll">scroll</span>
-</section>
+  <main class="tower">
+    <p class="spire-note">The spire. You made it to the top.</p>
 
-<section id="about">
-  <div class="about reveal">
-    <div class="section-label">001 — About</div>
-    <h2 class="section-title">The story so far.</h2>
-    <p>My journey started writing my first lines of code at IITA, and it led me through the trenches of Cellcore, Vasiti, Tuteria, and Murcul. Today, I'm the AVP of Engineering at <strong>Cowrywise</strong>, helping build the financial infrastructure for millions.</p>
-    <p>But my work isn't just about servers and code. I've taught Scratch and Python to 8-year-olds as the CTO of knowIT NGO, and organized weekly programming tutorials as President of the Braintemple Association. I speak at places like CX Con and ForLoop because I believe knowledge is meant to be shared. And when the screens turn off, I write poetry.</p>
-    <p>In January 2026, I was promoted alongside ten other incredible leaders at Cowrywise. I saw 11 chairs line up at the front of the room and thought we were about to play dancing chairs. When the announcements started, it didn't feel like "I made it." It felt like responsibility catching up to effort.</p>
-    <div class="about-highlight">
-      "We are Cathedral Builders—people who think in systems, care about continuity, and understand that what they are shaping must outlast them."
-    </div>
-  </div>
-</section>
+    <!-- 06 bell -->
+    <section id="bell" class="room room--dark" aria-labelledby="bell-h">
+      <h2 class="room__title" id="bell-h">Say hello.</h2>
+      <a class="bell__mail" href="mailto:contact@davidmadethis.com">contact@davidmadethis.com</a>
+      <ul class="bell__links">
+        <li><a href="https://github.com/othreecodes" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/obiuchennadavid/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://twitter.com/othreecodes" target="_blank" rel="noopener">Twitter/X</a></li>
+        <li><a href="http://www.theboynamedme.com" target="_blank" rel="noopener">Poetry</a></li>
+      </ul>
+    </section>
 
-<section id="experience">
-  <div class="section-label">002 — Experience</div>
-  <h2 class="section-title">Where I've been.</h2>
-  <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-role">AVP of Engineering <span class="timeline-current">Current</span></div>
-      <div class="timeline-company">Cowrywise</div>
-      <p class="timeline-desc">Part of the "Cathedral Builders." Leading engineering strategy, shaping systems that outlast us, and securing the financial future of our users.</p>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-role">Software Engineer</div>
-      <div class="timeline-company">Murcul</div>
-      <p class="timeline-desc">Shipped full-stack features that bridged the gap between complex platforms and user-friendly products.</p>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-role">Software Engineer</div>
-      <div class="timeline-company">Tuteria</div>
-      <p class="timeline-desc">Architected and built the Quiz Microservice from the ground up to handle scalable, isolated assessments.</p>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-role">Developer</div>
-      <div class="timeline-company">Vasiti</div>
-      <p class="timeline-desc">Wrote the core code that powered a competitive e-commerce marketplace for university students.</p>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-role">Developer</div>
-      <div class="timeline-company">Cellcore Nigeria</div>
-      <p class="timeline-desc">Cut my teeth on mobile and enterprise systems, learning how to build software for the real world.</p>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-role">Developer</div>
-      <div class="timeline-company">IITA</div>
-      <p class="timeline-desc">The genesis. Where I first learned how to turn logic into living, breathing applications.</p>
-    </div>
-  </div>
-</section>
-
-<section id="expertise">
-  <div class="section-label">003 — Expertise</div>
-  <h2 class="section-title">What I love doing.</h2>
-  <div class="expertise-grid">
-    <div class="expertise-card reveal">
-      <h3>Building Backends</h3>
-      <div class="expertise-tags">
-        <span>Python</span><span>Django</span><span>Node.js</span><span>NestJS</span><span>Go</span>
+    <!-- 05 choir -->
+    <section id="choir" class="room room--stone2" aria-labelledby="choir-h">
+      <h2 class="room__title" id="choir-h">Said out loud.</h2>
+      <div class="grid grid--talks">
+        <div class="tile"><h3 class="tile__t">DevFest Lagos 2026</h3><p class="tile__m">GDG Lagos, upcoming</p></div>
+        <div class="tile"><h3 class="tile__t">AI Agents Need Guardrails: Securing APIs in the Age of Autonomous Systems</h3><p class="tile__m">API Conf Lagos, Ruby Hall</p><p class="tile__y">Jul 2026</p></div>
+        <div class="tile"><h3 class="tile__t">CX Con</h3><p class="tile__m">Cowrywise</p><p class="tile__y">2025</p></div>
+        <div class="tile"><h3 class="tile__t">Data Privacy &amp; Security</h3><p class="tile__m">Simplified by Cowrywise</p><p class="tile__y">Feb 2021</p></div>
+        <div class="tile"><h3 class="tile__t">Software Team Development in Africa</h3><p class="tile__m">Case studies and challenges</p><p class="tile__y">Oct 2021</p></div>
+        <div class="tile"><h3 class="tile__t">Systematic Debugging</h3><p class="tile__m">Speaker Deck</p><p class="tile__y">Nov 2021</p></div>
+        <div class="tile"><h3 class="tile__t">Making Python Web Apps Faster</h3><p class="tile__m">Speaker Deck</p></div>
+        <div class="tile"><h3 class="tile__t">Deploying Your Django Application</h3><p class="tile__m">Speaker Deck</p></div>
+        <div class="tile"><h3 class="tile__t">ForLoop Ibadan</h3><p class="tile__m">Speaker and local coordinator</p><p class="tile__y">2017</p></div>
+        <div class="tile tile--teach"><h3 class="tile__t">CTO, knowIT NGO</h3><p class="tile__d">Taught Scratch and Python to kids aged 8 to 13.</p></div>
+        <div class="tile tile--teach"><h3 class="tile__t">President, Braintemple Association</h3><p class="tile__d">Organized weekly programming tutorials.</p></div>
       </div>
-    </div>
-    <div class="expertise-card reveal">
-      <h3>Orchestrating the Cloud</h3>
-      <div class="expertise-tags">
-        <span>AWS</span><span>VPC</span><span>ECS</span><span>Lambda</span><span>Docker</span><span>CloudFront</span><span>Route 53</span>
+    </section>
+
+    <!-- 04 chapels -->
+    <section id="chapels" class="room room--dark" aria-labelledby="chapels-h">
+      <h2 class="room__title" id="chapels-h">Built to be used.</h2>
+      <p class="chapels__lede">Products millions rely on, public works for Nigeria, and open source anyone can fork.</p>
+
+      <h3 class="sublabel sublabel--accent">High altar, at Cowrywise</h3>
+      <div class="grid grid--altar">
+        <article class="altar">
+          <div class="altar__top">
+            <h4 class="altar__t">The Cowrywise App</h4>
+            <p class="altar__impact"><span class="altar__n">3M+</span><span class="altar__l">users</span></p>
+          </div>
+          <p class="altar__d">Automated savings and investments for Nigerians, from ₦100 minimums to stocks across 140 listed companies.</p>
+        </article>
+        <article class="altar">
+          <div class="altar__top">
+            <h4 class="altar__t">Cowrywise Roundup</h4>
+            <p class="altar__impact"><span class="altar__n">Dec</span><span class="altar__l">every year</span></p>
+          </div>
+          <p class="altar__d">Conceptualized and built our year-end money summary: Spotify Wrapped, for your savings habits.</p>
+        </article>
       </div>
-    </div>
-    <div class="expertise-card reveal">
-      <h3>Securing the Vault</h3>
-      <div class="expertise-tags">
-        <span>WAF</span><span>SIEM</span><span>OpenSearch</span><span>Neptune</span><span>Incident Response</span><span>Fraud Detection</span>
+
+      <h3 class="sublabel">Public works, for Nigeria</h3>
+      <div class="grid grid--public">
+        <a class="work" href="https://github.com/othreecodes/natgrid-monitor" target="_blank" rel="noopener">
+          <span class="work__tag">Civic, open source</span>
+          <span class="work__t">NatGrid Monitor</span>
+          <span class="work__d">Real-time dashboard of Nigeria’s national power grid. Visibility before opinions.</span>
+          <span class="work__src">Source on GitHub</span>
+        </a>
+        <div class="work">
+          <span class="work__tag">Civic</span>
+          <span class="work__t">Compare The Markets</span>
+          <span class="work__d">Compare retail market prices across Nigerian vendors, so everyday people stop overpaying.</span>
+        </div>
+        <div class="work">
+          <span class="work__tag">Infra</span>
+          <span class="work__t">PUSH-IT</span>
+          <span class="work__d">A cross-platform notification system engineered for mobile.</span>
+        </div>
       </div>
-    </div>
-    <div class="expertise-card reveal">
-      <h3>Thinking in Systems</h3>
-      <div class="expertise-tags">
-        <span>Microservices</span><span>SNS/SQS</span><span>Event-Driven</span><span>Graph DBs</span><span>Real-time Pipelines</span>
+
+      <div class="sublabel oss__head">
+        <h3 class="sublabel oss__label">Open source, by stars<span data-oss-live></span></h3>
+        <span><span class="oss__total"><span data-oss-stars>159</span> stars</span> and <span data-oss-forks>52</span> forks across <span data-oss-count>6</span> repos</span>
       </div>
-    </div>
-    <div class="expertise-card reveal">
-      <h3>Shipping Reliably</h3>
-      <div class="expertise-tags">
-        <span>GitHub Actions</span><span>GitLab CI</span><span>Docker</span><span>SES</span><span>CloudFormation</span>
+      <div class="oss" data-oss>
+        <a class="oss__row" href="https://github.com/othreecodes/MY-RIDE" target="_blank" rel="noopener">
+          <span><span class="oss__t">MY-RIDE</span><span class="oss__lang">Django and JS</span></span>
+          <span class="oss__d">Carpooling and ride-sharing app built with Django and Bootstrap.</span>
+          <span class="oss__meter"><span class="oss__nums"><span class="oss__stars">★ 68</span><span class="oss__forks">⑂ 34</span></span><span class="oss__track"><span class="oss__bar" style="--fill:1"></span></span></span>
+        </a>
+        <a class="oss__row" href="https://github.com/othreecodes/APX" target="_blank" rel="noopener">
+          <span><span class="oss__t">APX</span><span class="oss__lang">Java</span></span>
+          <span class="oss__d">A JavaFX library for building MVC desktop applications.</span>
+          <span class="oss__meter"><span class="oss__nums"><span class="oss__stars">★ 46</span><span class="oss__forks">⑂ 7</span></span><span class="oss__track"><span class="oss__bar" style="--fill:.676"></span></span></span>
+        </a>
+        <a class="oss__row" href="https://github.com/othreecodes/Quicksend" target="_blank" rel="noopener">
+          <span><span class="oss__t">QuickSend</span><span class="oss__lang">Java</span></span>
+          <span class="oss__d">Mails templated applications with your CV to many companies at once.</span>
+          <span class="oss__meter"><span class="oss__nums"><span class="oss__stars">★ 27</span><span class="oss__forks">⑂ 7</span></span><span class="oss__track"><span class="oss__bar" style="--fill:.397"></span></span></span>
+        </a>
+        <a class="oss__row" href="https://github.com/othreecodes/pyconngavi" target="_blank" rel="noopener">
+          <span><span class="oss__t">PyCon NG Avatars</span><span class="oss__lang">Python</span></span>
+          <span class="oss__d">Branded avatar generator for PyCon Nigeria 2017, used by hundreds of attendees.</span>
+          <span class="oss__meter"><span class="oss__nums"><span class="oss__stars">★ 12</span><span class="oss__forks">⑂ 3</span></span><span class="oss__track"><span class="oss__bar" style="--fill:.176"></span></span></span>
+        </a>
+        <a class="oss__row" href="https://github.com/othreecodes/CURRICULA" target="_blank" rel="noopener">
+          <span><span class="oss__t">CURRICULA</span><span class="oss__lang">TypeScript</span></span>
+          <span class="oss__d">Tracks course outlines and collects after-class feedback to improve class interaction.</span>
+          <span class="oss__meter"><span class="oss__nums"><span class="oss__stars">★ 6</span><span class="oss__forks">⑂ 1</span></span><span class="oss__track"><span class="oss__bar" style="--fill:.088"></span></span></span>
+        </a>
+        <a class="oss__row" href="https://github.com/othreecodes/interswitch-python-sdk" target="_blank" rel="noopener">
+          <span><span class="oss__t">Interswitch Python SDK</span><span class="oss__lang">Python</span></span>
+          <span class="oss__d">Unofficial Python client for Nigeria’s biggest payment processor.</span>
+          <span class="oss__meter"><span class="oss__nums"><span class="oss__stars">★ 0</span><span class="oss__forks">⑂ 0</span></span><span class="oss__track"><span class="oss__bar" style="--fill:0"></span></span></span>
+        </a>
       </div>
-    </div>
-    <div class="expertise-card reveal">
-      <h3>Exploring the Future</h3>
-      <div class="expertise-tags">
-        <span>LLM Agents</span><span>Embeddings</span><span>RAG Pipelines</span><span>Fraud ML</span><span>Time-Series Models</span>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="projects">
-  <div class="section-label">004 — Projects</div>
-  <h2 class="section-title">Things I've brought to life.</h2>
-  <div class="projects-grid">
-    <div class="project-card reveal">
-      <div class="project-num">01</div>
-      <h3>The Cowrywise App</h3>
-      <p>A free digital personal finance app that helps people automate their regular savings and investments easily while earning competitive returns.</p>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">02</div>
-      <h3>Cowrywise Roundup</h3>
-      <p>Conceptualized and built our year-end financial summary feature—think Spotify Wrapped, but for your money and savings habits.</p>
-    </div><div class="project-card reveal">
-      <div class="project-num">03</div>
-      <h3>Compare The Markets</h3>
-      <p>A Nigerian platform I built to help everyday people compare the retail prices of market products across different vendors.</p>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">04</div>
-      <h3>PUSH-IT</h3>
-      <p>A robust, cross-platform notification system engineered specifically for mobile devices.</p>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">05</div>
-      <h3>knowIT NGO</h3>
-      <p>Served as CTO and taught Scratch and Python to kids aged 8-13, proving that you're never too young to start building.</p>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">06</div>
-      <h3>NatGrid Monitor</h3>
-      <p>A real-time dashboard tracking Nigeria's national power grid — because understanding your country's infrastructure starts with visibility.</p>
-      <a href="https://github.com/othreecodes/natgrid-monitor" class="project-link" target="_blank" rel="noopener">GitHub →</a>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">07</div>
-      <h3>QuickSend</h3>
-      <p>A desktop app that blasts templated emails with your CV to prospective employers. Built in Java, 28 stars — apparently a lot of people needed this.</p>
-      <a href="https://github.com/othreecodes/Quicksend" class="project-link" target="_blank" rel="noopener">GitHub →</a>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">08</div>
-      <h3>PyCon NG Avatar Generator</h3>
-      <p>Built the branded avatar generator for PyCon Nigeria 2017. Upload a photo, get a conference-branded profile pic. Simple, fun, and used by hundreds of attendees.</p>
-      <a href="https://github.com/othreecodes/pyconngavi" class="project-link" target="_blank" rel="noopener">GitHub →</a>
-    </div>
-    <div class="project-card reveal">
-      <div class="project-num">09</div>
-      <h3>Interswitch Python SDK</h3>
-      <p>An unofficial Python SDK for Interswitch's payment gateway — because Nigeria's biggest payment processor deserved a proper Python client.</p>
-      <a href="https://github.com/othreecodes/interswitch-python-sdk" class="project-link" target="_blank" rel="noopener">GitHub →</a>
-    </div>
-  </div>
-</section>
+    <!-- 03 workshop -->
+    <section id="workshop" class="room room--stone2" aria-labelledby="workshop-h">
+      <h2 class="room__title" id="workshop-h">Load-bearing tools.</h2>
+      <div class="grid grid--stack">
+        <div class="tile"><h3 class="stack__k">Backends</h3><ul class="stack__t"><li>Python</li><li>Django</li><li>Node.js</li><li>NestJS</li><li>Go</li></ul></div>
+        <div class="tile"><h3 class="stack__k">Cloud</h3><ul class="stack__t"><li>AWS</li><li>VPC</li><li>ECS</li><li>Lambda</li><li>Docker</li><li>CloudFront</li><li>Route 53</li></ul></div>
+        <div class="tile"><h3 class="stack__k">Security</h3><ul class="stack__t"><li>WAF</li><li>SIEM</li><li>OpenSearch</li><li>Neptune</li><li>Incident Response</li><li>Fraud Detection</li></ul></div>
+        <div class="tile"><h3 class="stack__k">Systems</h3><ul class="stack__t"><li>Microservices</li><li>SNS/SQS</li><li>Event-Driven</li><li>Graph DBs</li><li>Real-time Pipelines</li></ul></div>
+        <div class="tile"><h3 class="stack__k">Delivery</h3><ul class="stack__t"><li>GitHub Actions</li><li>GitLab CI</li><li>SES</li><li>CloudFormation</li></ul></div>
+        <div class="tile"><h3 class="stack__k">Frontier</h3><ul class="stack__t"><li>LLM Agents</li><li>Embeddings</li><li>RAG</li><li>Fraud ML</li><li>Time-Series</li></ul></div>
+      </div>
+    </section>
 
-<section id="contact" class="contact">
-  <div class="section-label">005 — Contact</div>
-  <h2 class="section-title">Say hello.</h2>
-  <p>Whether you want to chat about engineering leadership, systems architecture, or share a good poem, I'm always open to a real conversation.</p>
-  <a href="mailto:contact@davidmadethis.com" class="contact-email">contact@davidmadethis.com</a>
-  <div class="socials">
-    <a href="https://github.com/othreecodes" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://www.linkedin.com/in/obiuchennadavid/" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://twitter.com/othreecodes" target="_blank" rel="noopener">Twitter/X</a>
-    <a href="http://www.theboynamedme.com" target="_blank" rel="noopener">Poetry</a>
-  </div>
-</section>
+    <!-- 02 nave (list is in chronological order; CSS stacks it bottom-up) -->
+    <section id="nave" class="room room--stone3" aria-labelledby="nave-h">
+      <h2 class="room__title" id="nave-h">Career, read bottom-up.</h2>
+      <ol class="career">
+        <li class="career__row"><h3 class="career__co">IITA</h3><div><p class="career__role">Developer</p><p class="career__d">The genesis. Where I first turned logic into living, breathing applications.</p></div></li>
+        <li class="career__row"><h3 class="career__co">Cellcore Nigeria</h3><div><p class="career__role">Developer</p><p class="career__d">Cut my teeth on mobile and enterprise systems: software for the real world.</p></div></li>
+        <li class="career__row"><h3 class="career__co">Vasiti</h3><div><p class="career__role">Developer</p><p class="career__d">Wrote the core code powering an e-commerce marketplace for university students.</p></div></li>
+        <li class="career__row"><h3 class="career__co">Tuteria</h3><div><p class="career__role">Software Engineer</p><p class="career__d">Architected the Quiz Microservice from scratch for scalable, isolated assessments.</p></div></li>
+        <li class="career__row"><h3 class="career__co">Murcul</h3><div><p class="career__role">Software Engineer</p><p class="career__d">Shipped full-stack features bridging complex platforms and friendly products.</p></div></li>
+        <li class="career__row is-now"><h3 class="career__co">Cowrywise</h3><div><p class="career__role">Senior Engineer, then AVP Engineering</p><p class="career__d">One of eleven “Cathedral Builders.” Engineering strategy and systems meant to outlast us, for 3M+ users.</p></div></li>
+      </ol>
+    </section>
 
-<footer>
-  <p>© 2026 Obi Uchenna David — <span>David made this</span></p>
-</footer>
+    <!-- 01 foundation -->
+    <section id="foundation" class="room room--dark" aria-labelledby="foundation-h">
+      <h2 class="room__title" id="foundation-h">Origins and load.</h2>
+      <div class="grid grid--stats">
+        <div class="stat"><p class="stat__v">3M+</p><p class="stat__l">Nigerians whose money runs on systems I help build at Cowrywise</p></div>
+        <div class="stat"><p class="stat__v">1M+</p><p class="stat__l">stock trades on Cowrywise within a year of launching Stocks</p></div>
+        <div class="stat"><p class="stat__v">11/70</p><p class="stat__l">people promoted to AVP at once, January 2026. I was one.</p></div>
+        <div class="stat"><p class="stat__v">10y</p><p class="stat__l">since the first lines of code at IITA</p></div>
+      </div>
+      <p class="gh" data-gh hidden>On GitHub since <span data-gh-since></span>: <span data-gh-repos></span> public repos and <span data-gh-followers></span> followers.</p>
+    </section>
 
-<script>
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }});
-}, { threshold: 0.15 });
-document.querySelectorAll('.reveal, .timeline-item').forEach(el => observer.observe(el));
-
-// Nav hide on scroll down
-let lastY = 0;
-window.addEventListener('scroll', () => {
-  const y = window.scrollY;
-  document.getElementById('nav').classList.toggle('hide', y > lastY && y > 100);
-  lastY = y;
-}, { passive: true });
-</script>
-
+    <!-- ground -->
+    <section id="ground" class="ground" aria-labelledby="ground-h">
+      <h1 class="ground__name" id="ground-h">Obi Uchenna<br>David</h1>
+      <p class="ground__role">AVP Engineering at Cowrywise, Lagos</p>
+      <div class="ground__foot">
+        <p class="ground__lede">This page is built like a cathedral: from the ground up.</p>
+        <button class="ground__go" type="button" data-go="foundation">Take the stairs up</button>
+      </div>
+    </section>
+  </main>
+</div>
 </body>
 </html>

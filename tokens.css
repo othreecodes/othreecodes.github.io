@@ -1,0 +1,59 @@
+/* Hallmark · genre: atmospheric · macrostructure: Narrative Workflow · theme: Terminal · enrichment: E7 single bloom · nav: N8 · footer: Ft2
+ * theme axes: paper=dark · display=mono (JetBrains Mono, roman) · accent=chromatic-other (phosphor green, hue 150)
+ * tone: technical · audience: general · use: establish credibility
+ * knobs — N8: prompt=$, cursor=after final flag, width=content · F4 steps: numbering=v1.0/v2.0, layout=vertical, connector=rule
+ *         Ft2: order=wordmark/credit, separator=middot, density=spaced
+ * differs from prior build (Manifesto · Brutal · N9 · Ft4) on: macrostructure, paper band, display style, accent hue, nav, footer
+ * Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5
+ * contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48)
+ * responsive: pass (49) · icons: pass (30) · mobile: pass (34, 49, 50–57)
+ */
+:root {
+  /* color — OKLCH, phosphor anchor (hue 150) */
+  --color-paper:    oklch(15% 0.015 150);
+  --color-paper-2:  oklch(19% 0.018 150);
+  --color-rule:     oklch(34% 0.035 150);
+  --color-neutral:  oklch(66% 0.030 150);
+  --color-muted:    oklch(76% 0.022 150);
+  --color-ink:      oklch(93% 0.012 145);
+  --color-accent:   oklch(80% 0.190 150);
+  --color-accent-deep: oklch(60% 0.140 150);
+  --color-ink-on-accent: oklch(16% 0.020 150);
+  --color-focus:    oklch(80% 0.190 150);
+  --bloom: oklch(65% 0.16 150 / 0.14);
+
+  /* type — JetBrains Mono carries the terminal; IBM Plex Sans carries prose */
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-body: 'IBM Plex Sans', 'Helvetica Neue', sans-serif;
+
+  /* scale — major third (1.25) from 16px */
+  --text-xs:   0.7rem;
+  --text-sm:   0.8rem;
+  --text-base: 1rem;
+  --text-md:   1.25rem;
+  --text-lg:   1.5625rem;
+  --text-xl:   1.9531rem;
+  --text-2xl:  2.4414rem;
+  --text-display-s: clamp(1.75rem, 3vw + 0.5rem, 3rem);
+  --text-display:   clamp(2.5rem, 5.5vw + 0.5rem, 5.25rem);
+
+  /* space — 4pt scale */
+  --space-2xs: 0.25rem;
+  --space-xs:  0.5rem;
+  --space-sm:  0.75rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 9rem;
+
+  --page-gutter: clamp(1rem, 5vw, 4.5rem);
+  --measure: 62ch;
+
+  /* motion — Terminal runs at 0×: no transitions; the caret is the only moving thing */
+  --rule-hair: 1px;
+  --rule-mid: 2px;
+
+  --z-base: 1;
+}
