@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 117" fill="none" stroke="#263951" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 4 0" stroke-width="1"/>
+    </pattern>
+    <pattern id="windows" width="7" height="6" patternUnits="userSpaceOnUse">
+      <path d="M1 1v2m2-2v2" stroke-width="1.3"/>
+    </pattern>
+    <g id="cables" stroke-width="1.1">
+      <path d="M0 13-99 79M0 17-89 79M0 21-80 79M0 26-71 79M0 30-62 79M0 34-53 79M0 38-45 79M0 42-37 79M0 46-29 79M0 50-22 79M0 54-15 79"/>
+    </g>
+    <g id="palm">
+      <path d="M1 1Q6 8 5 26M0 0Q2 6 3 25M0 0Q-10-5-15 6-7 0 0 0Q-7 2-5 12L0 1Q6-6 14 1L0 0Q6 1 8 10ZM0 0Q-1-7-9-8L0 0Q1-10 9-9Z" fill="url(#hatch)"/>
+    </g>
+  </defs>
+  <path d="M6 95Q72 90 155 93T311 93L454 94M21 97l118-1m-72 5 35-1m-64 5h38m20 0 57-2m-33 6h13m32-10 34 1m-61-3 115 1m-44 6 17-1m6 4h59m-9-8 32-1m24 1h96m-88 5 35-1m15 5 15-1m-97-4 17-1m-68 9h14"/>
+  <path d="M30 92V71l14-1V48l21-2v46M45 48l6-4h19v37m-3-23 10-1v-21l18-5 2 61m-1-61 8 5v53m-21-55 1-7h6v5m-4-6V15M107 91V61l13-1V42l8-3 17 2v50m-24-48 17 2v44M127 39v-6m16 8v-5M147 92V57h14v34m3 0V70l13-1v21m5-1V53l13-4v41m1-39 6 5v35"/>
+  <path fill="url(#windows)" d="M45 51h16v39H45zM79 40l15-4v54H79zM122 48h14v41h-14zM183 57l10-4v35h-10z"/>
+  <path fill="url(#hatch)" d="M64 49h5v39h-5zM97 35l7 3v50h-6zM138 46l6-3v44h-6zM197 56l5 1v30h-5zM106 67h13v23h-13zM149 61h9v29h-9z"/>
+  <use href="#palm" x="20" y="68"/><use href="#palm" transform="translate(39 77) scale(.65)"/>
+  <use href="#palm" x="72" y="72"/><use href="#palm" x="166" y="72"/>
+  <use href="#palm" x="428" y="68"/><use href="#palm" transform="translate(444 76) scale(.7)"/>
+  <path d="M16 91q2-8 7-3 7-9 9-2 5-5 8 3 9-10 14-3 10-7 13 1 5-8 12 0 6-7 13-1 6-6 9 1 5-7 13-1 6-7 14 1 9-8 14 0 7-9 15 0 5-6 13-1l32 6H16Z" fill="url(#hatch)"/>
+  <use href="#cables" x="306"/><use href="#cables" transform="translate(311) scale(-1 1)"/>
+  <path d="M301 80 307 5l4-1 4 76h-4l-3-55-3 55zM307 7l-4 72" fill="url(#hatch)"/>
+  <path d="M175 80q107-4 249 0l-1 4q-93-3-248 0zm35 4v8h6v-9m38 0 1 10h5l1-10m36 0 5 10h13l4-10m35 0v9h6v-9m38 1v8h6v-8m-99 1 2 6m4-6-1 6"/>
+  <path d="M171 22q7-2 11 5 3-8 11-9m8 16q5 0 8 4 2-6 9-7m145-8q5-2 9 3 4-7 12-7m-3 19q5-2 8 2 3-6 9-5"/>
+</svg>

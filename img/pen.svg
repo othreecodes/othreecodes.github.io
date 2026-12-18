@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 600">
+  <defs>
+    <linearGradient id="lacquer">
+      <stop stop-color="#0c0b0b"/><stop offset=".12" stop-color="#332f2c"/>
+      <stop offset=".21" stop-color="#777572"/><stop offset=".26" stop-color="#454441"/>
+      <stop offset=".38" stop-color="#222121"/><stop offset=".62" stop-color="#0a0909"/>
+      <stop offset=".88" stop-color="#141212"/><stop offset="1" stop-color="#37312e"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#7b4921"/><stop offset=".18" stop-color="#ffdb87"/>
+      <stop offset=".27" stop-color="#fff5c4"/><stop offset=".45" stop-color="#e4ad53"/>
+      <stop offset=".68" stop-color="#966126"/><stop offset=".9" stop-color="#ebc478"/>
+      <stop offset="1" stop-color="#764718"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#lacquer)" d="M4 434Q0 135 7 25Q9 1 20 1Q32 2 33 25Q40 135 36 434Z"/>
+  <path fill="url(#gold)" d="M6 29H34V35H6ZM4 420H36V425H4ZM4 429H36V437H4Z"/>
+  <path fill="url(#lacquer)" d="M5 437H35Q30 487 35 520H5Q10 487 5 437"/>
+  <path fill="url(#gold)" d="M4 518H36V526H4ZM8 526H32L36 553Q24 567 20 599Q15 567 4 553Z"/>
+  <path stroke="#704217" stroke-width="1.2" fill="none" d="M12 530 8 551 20 571 32 551 28 530M20 553V599M20 534l-5 6 5 6 5-6Z"/>
+  <circle cx="20" cy="552" r="3" fill="#321e0f"/>
+</svg>
